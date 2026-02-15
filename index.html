@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MoodFlix</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SUA IMAGEM -->
+        <img src="Logo.png" class="logo">
+
+        <!-- PERGUNTA -->
+        <h2>Como está seu humor hoje?</h2>
+
+        <!-- PESQUISA -->
+        <div class="search-box">
+
+            <input
+                id="inputHumor"
+                type="text"
+                placeholder="Ex: feliz, triste, apaixonado"
+            >
+
+            <button onclick="buscarFilme()">
+                Buscar
+            </button>
+
+        </div>
+
+        <!-- RESULTADO -->
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

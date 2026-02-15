@@ -1,0 +1,213 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* FUNDO */
+body {
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg,
+            #0a0f2c,
+            #1a0f3d,
+            #0f1a40);
+
+    color: white;
+}
+
+
+/* CONTAINER */
+.container {
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 0 20px rgba(0, 140, 255, 0.3),
+        0 0 40px rgba(140, 0, 255, 0.2);
+
+    width: 90%;
+    max-width: 500px;
+
+}
+
+
+/* LOGO */
+.logo {
+
+    width: 180px;
+
+    margin-bottom: 20px;
+
+    filter:
+        drop-shadow(0 0 10px #008cff) drop-shadow(0 0 20px #8c00ff);
+
+    transition: 0.3s;
+
+}
+
+.logo:hover {
+
+    transform: scale(1.05);
+
+    filter:
+        drop-shadow(0 0 20px #008cff) drop-shadow(0 0 40px #8c00ff);
+
+}
+
+
+/* TÍTULO */
+h1 {
+
+    margin-bottom: 20px;
+
+    font-weight: normal;
+
+    text-shadow:
+        0 0 10px rgba(0, 140, 255, 0.6),
+        0 0 20px rgba(140, 0, 255, 0.4);
+
+}
+
+
+/* INPUT + BOTÃO */
+.search-box {
+
+    display: flex;
+
+    gap: 10px;
+
+    justify-content: center;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* INPUT */
+input {
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    border: none;
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    color: white;
+
+    width: 70%;
+
+    box-shadow: 0 0 10px rgba(0, 140, 255, 0.3);
+
+}
+
+
+input::placeholder {
+
+    color: rgba(255, 255, 255, 0.6);
+
+}
+
+
+/* BOTÃO */
+button {
+
+    padding: 12px 18px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(45deg,
+            #008cff,
+            #8c00ff);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    box-shadow: 0 0 10px rgba(0, 140, 255, 0.6);
+
+    transition: 0.3s;
+
+}
+
+
+button:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 20px #008cff,
+        0 0 30px #8c00ff;
+
+}
+
+
+/* RESULTADO */
+#resultado {
+
+    margin-top: 10px;
+
+    animation: aparecer 0.5s ease;
+
+}
+
+
+/* POSTER */
+#resultado img {
+    width: 170px;
+    height: auto;
+
+    margin-top: 10px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 20px rgba(0, 140, 255, 0.6),
+        0 0 30px rgba(140, 0, 255, 0.4);
+
+}
+
+
+/* ANIMAÇÃO */
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
